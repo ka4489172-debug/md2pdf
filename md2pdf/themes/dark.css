@@ -1,0 +1,122 @@
+/* Dark theme — light-on-dark for screen-oriented PDF output */
+
+@page {
+    size: A4;
+    margin: 2.5cm 2cm;
+    background: #1e1e1e;
+}
+
+body {
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+    font-size: 11pt;
+    line-height: 1.65;
+    color: #d4d4d4;
+    background-color: #1e1e1e;
+    max-width: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+    font-weight: bold;
+    margin-top: 1.2em;
+    margin-bottom: 0.4em;
+    color: #e8e8e8;
+    page-break-after: avoid;
+}
+
+h1 { font-size: 2em; border-bottom: 2px solid #444; padding-bottom: 0.2em; }
+h2 { font-size: 1.5em; border-bottom: 1px solid #333; padding-bottom: 0.1em; }
+h3 { font-size: 1.25em; }
+h4 { font-size: 1.1em; }
+h5 { font-size: 1em; }
+h6 { font-size: 0.9em; color: #888; }
+
+p {
+    margin: 0.6em 0;
+}
+
+a {
+    color: #569cd6;
+    text-decoration: underline;
+}
+
+code {
+    font-family: "Courier New", "Consolas", monospace;
+    font-size: 0.88em;
+    background-color: #2d2d2d;
+    padding: 0.1em 0.3em;
+    border-radius: 3px;
+    color: #ce9178;
+}
+
+pre {
+    font-family: "Courier New", "Consolas", monospace;
+    font-size: 0.85em;
+    background-color: #252526;
+    border: 1px solid #3c3c3c;
+    border-left: 4px solid #569cd6;
+    padding: 0.8em 1em;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    page-break-inside: avoid;
+    color: #d4d4d4;
+}
+
+pre code {
+    background-color: transparent;
+    padding: 0;
+    color: inherit;
+    font-size: inherit;
+}
+
+blockquote {
+    border-left: 4px solid #555;
+    margin: 1em 0;
+    padding: 0.5em 1em;
+    color: #aaa;
+    background-color: #252526;
+    font-style: italic;
+}
+
+ul, ol {
+    margin: 0.6em 0;
+    padding-left: 2em;
+}
+
+li {
+    margin: 0.2em 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1em 0;
+    font-size: 0.9em;
+}
+
+th, td {
+    border: 1px solid #444;
+    padding: 0.5em 0.8em;
+    text-align: left;
+}
+
+th {
+    background-color: #2d2d2d;
+    font-weight: bold;
+    color: #e8e8e8;
+}
+
+tr:nth-child(even) {
+    background-color: #252526;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #444;
+    margin: 1.5em 0;
+}

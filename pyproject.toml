@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "md2pdf"
+version = "0.1.0"
+description = "A Python library and CLI tool for converting Markdown to PDF"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "md2pdf contributors"}
+]
+keywords = ["markdown", "pdf", "converter", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Text Processing :: Markup",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "mistune>=3.0.0",
+    "weasyprint>=60.0",
+    "pygments>=2.15",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.scripts]
+md2pdf = "md2pdf.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/example/md2pdf"
+Issues = "https://github.com/example/md2pdf/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["md2pdf*"]
+
+[tool.setuptools.package-data]
+md2pdf = ["*.css", "themes/*.css"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=md2pdf --cov-report=term-missing"
